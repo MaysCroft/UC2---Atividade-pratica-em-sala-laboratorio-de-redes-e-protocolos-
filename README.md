@@ -202,5 +202,14 @@ endereços IP. <br>
 *Justificativa:* explique a finalidade do DNS e por que ele é importante para facilitar o acesso aos serviços de
 rede.
 
+<img width="486" height="420" alt="Captura de tela 2026-12-10 202245" src="https://github.com/user-attachments/assets/9aa9b762-0d65-4c15-a261-2fdee44e2211" />
+
+<img width="740" height="224" alt="Captura de tela 2026-12-10 202235" src="https://github.com/user-attachments/assets/e473e5ff-4cba-47a2-9c0e-07911f546ee8" />
+
+<img width="739" height="249" alt="Captura de tela 2026-12-10 202415" src="https://github.com/user-attachments/assets/e9f56761-720f-4682-a1c3-e9d3e8770f35" />
+
+<img width="761" height="327" alt="Captura de tela 2026-12-10 202801" src="https://github.com/user-attachments/assets/b8b71731-6eed-4bc6-95d9-109f8ed79ea8" />
+
+<img width="762" height="393" alt="Captura de tela 2026-12-10 202957" src="https://github.com/user-attachments/assets/3977d42b-5f04-4eaf-ab79-effc11383403" />
 
 ---
