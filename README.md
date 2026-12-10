@@ -16,7 +16,7 @@ Monte uma rede local contendo apenas dois computadores conectados entre si. <br>
 *Justificativa:* explique qual tipo de conexão foi utilizado e por que ele atende à necessidade de
 comunicação entre apenas dois dispositivos.
 
-<img width="320" height="128" alt="cen 1" src="https://github.com/user-attachments/assets/2ab3c59d-0f0b-40c5-915a-ef5aea232f8f" />
+<img width="336" height="98" alt="Captura de tela 2026-12-10 200319" src="https://github.com/user-attachments/assets/4fc49675-bb99-43f9-86b8-3c427f4a16dc" />
 
 <img width="696" height="287" alt="cen 1 config" src="https://github.com/user-attachments/assets/dd16b28d-7309-42b3-8309-fadbb7aec144" />
 
@@ -41,7 +41,7 @@ Monte uma rede local com seis computadores conectados exclusivamente por comunic
 *Justificativa:* explique por que a solução wireless é adequada para esse cenário e quais são suas vantagens
 e limitações em comparação com uma rede cabeada.
 
-<img width="519" height="445" alt="cen 2" src="https://github.com/user-attachments/assets/bc21e1fe-f000-4816-af12-9c3acc667890" />
+<img width="530" height="353" alt="Captura de tela 2026-12-10 200407" src="https://github.com/user-attachments/assets/57ea356a-14ed-48bd-8a14-64aefb8ec229" />
 
 <img width="697" height="758" alt="cen 2 config pc" src="https://github.com/user-attachments/assets/25a7bc93-4a27-446e-9b15-9dee80c35946" />
 
@@ -87,6 +87,8 @@ Apresente também as limitações do HUB nesse tipo de infraestrutura.
 
 <img width="545" height="326" alt="cen 4" src="https://github.com/user-attachments/assets/310f2521-8447-4a05-b2c7-b34fb6bdc5d6" />
 
+<img width="641" height="754" alt="cen 4 peca pc" src="https://github.com/user-attachments/assets/f054c3da-a475-47cf-abe5-6f6fc7e078bb" />
+
 <img width="620" height="610" alt="cen 4 teste ping" src="https://github.com/user-attachments/assets/f31f71c2-8fc3-4416-be00-7887d3e0f68f" />
 
 
@@ -107,6 +109,8 @@ HUBs para ampliar uma rede.
 
 <img width="542" height="366" alt="cen 5" src="https://github.com/user-attachments/assets/0ab4986f-8dec-477c-9359-c9a1e3d98f18" />
 
+<img width="622" height="653" alt="Captura de tela 2026-12-10 191538" src="https://github.com/user-attachments/assets/dbfdb460-29bc-4181-ac7c-823590bd8661" />
+
 
 ## Cenário 6 – Expansão de rede utilizando apenas switch
 Uma empresa possui uma rede local e precisa ampliar sua infraestrutura para atender a novos
@@ -123,6 +127,11 @@ computadores. <br>
 *Justificativa:* explique como a expansão foi realizada e quais vantagens o switch apresenta em relação ao
 HUB nesse cenário.
 
+<img width="622" height="395" alt="Captura de tela 2026-12-10 193746" src="https://github.com/user-attachments/assets/03879f35-f981-4042-a57c-0c08aa2e5cfc" />
+
+<img width="743" height="206" alt="Captura de tela 2026-12-10 192141" src="https://github.com/user-attachments/assets/6cebfb9e-5578-466c-af49-7231694ba187" />
+
+<img width="737" height="567" alt="Captura de tela 2026-12-10 193534" src="https://github.com/user-attachments/assets/dad94cf3-86db-45cd-b46b-fcf2d1d1ebb6" />
 
 ## Cenário 7 – Montagem e configuração de servidor DHCP
 Monte uma rede local com um servidor DHCP responsável por distribuir automaticamente as
@@ -142,6 +151,14 @@ configurações IP dos computadores. <br>
 *Justificativa:* explique a finalidade do DHCP e por que a distribuição automática de endereços IP facilita a
 administração de uma rede.
 
+<img width="456" height="431" alt="Captura de tela 2026-12-10 194418" src="https://github.com/user-attachments/assets/0627bef9-146d-4b2a-85f3-ca67a995f3a5" />
+
+<img width="742" height="433" alt="Captura de tela 2026-12-10 195238" src="https://github.com/user-attachments/assets/63a52ff8-1e7c-48e2-99ea-c4b052343b86" />
+
+<img width="737" height="247" alt="Captura de tela 2026-12-10 195348" src="https://github.com/user-attachments/assets/375405f0-6d76-4d07-9d75-ff40ebddbf11" />
+
+<img width="737" height="740" alt="Captura de tela 2026-12-10 195757" src="https://github.com/user-attachments/assets/98602055-f240-4e73-a53e-23fd52ac5cd7" />
+
 ## Cenário 8 – Montagem e configuração de servidor HTTP
 Monte uma rede local contendo um servidor HTTP responsável por disponibilizar uma página web aos
 computadores da rede. <br>
@@ -157,6 +174,16 @@ computadores da rede. <br>
 
 *Justificativa:* explique a finalidade do serviço HTTP e como ele permite disponibilizar informações aos
 usuários da rede.
+
+<img width="505" height="382" alt="Captura de tela 2026-12-10 201007" src="https://github.com/user-attachments/assets/20463dc8-cde4-4873-9880-a4a8fbad97bc" />
+
+<img width="760" height="262" alt="Captura de tela 2026-12-10 200913" src="https://github.com/user-attachments/assets/ada5cc3f-16c5-41e6-b291-53807bad428c" />
+
+<img width="758" height="285" alt="Captura de tela 2026-12-10 201031" src="https://github.com/user-attachments/assets/463e1e07-0738-4e47-a9b8-9f703bf92bc2" />
+
+<img width="759" height="190" alt="Captura de tela 2026-12-10 201412" src="https://github.com/user-attachments/assets/930f3fe6-5021-4479-8553-279a1fa775e9" />
+
+<img width="757" height="246" alt="Captura de tela 2026-12-10 201709" src="https://github.com/user-attachments/assets/9fbd1447-3aa7-45ec-9e44-e4725be23525" />
 
 ## Cenário 9 – Montagem e configuração de servidor DNS
 Monte uma rede local contendo um servidor DNS responsável por resolver nomes de domínio para
@@ -174,5 +201,6 @@ endereços IP. <br>
 
 *Justificativa:* explique a finalidade do DNS e por que ele é importante para facilitar o acesso aos serviços de
 rede.
+
 
 ---
